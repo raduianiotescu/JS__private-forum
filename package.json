@@ -1,0 +1,21 @@
+{
+  "name": "private-forum",
+  "version": "1.0.0",
+  "description": "Simple private forum",
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production"
+  },
+  "dependencies": {
+    "firebase": "^11.9.1"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.0",
+    "html-webpack-plugin": "^5.5.0",
+    "style-loader": "^4.0.0",
+    "css-loader": "^6.8.0",
+    "dotenv": "^16.1.0"
+  }
+}
